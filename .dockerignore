@@ -1,0 +1,10 @@
+# Docker ignore file
+.git
+.github
+.gitignore
+*.md
+LICENSE
+FORENSIC-REPORT.md
+DEPLOYMENT-GUIDE.md
+screenshots/
+docs/
